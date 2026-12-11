@@ -37,7 +37,7 @@ kode React untuk mengisi situs.
 | `meta.tahap` | `"kerangka"` selama isi belum siap, `"siap"` untuk mematikan pemberitahuan di atas halaman |
 | `meta.diperbarui` | Tanggal pembaruan terakhir, format `YYYY-MM-DD` |
 | `desa` | Nama desa, kecamatan, kabupaten, provinsi |
-| `profil` | Daftar label dan nilai. Isi `null` kalau datanya belum ada |
+| `profil` | Daftar berkelompok (Wilayah, Pemerintahan, Penduduk). Isi `null` kalau datanya belum ada; `catatan` untuk keterangan tambahan |
 | `potensi` | Kartu potensi desa |
 | `kegiatan` | Agenda dan kabar. Urutkan bebas; tampilan mengurutkan sendiri |
 | `galeri` | Daftar foto dan judulnya |
@@ -96,7 +96,19 @@ src/
 public/
   foto/              foto yang diunggah
   favicon.svg
+docs/
+  profil-desa.md     ringkasan data desa dan sumbernya
 ```
+
+## Sumber data
+
+Angka profil desa diambil dari **Kecamatan Balongan Dalam Angka 2026** (BPS
+Kabupaten Indramayu), kondisi umum tahun 2025. Rincian data dan catatan
+kelengkapannya ada di `docs/profil-desa.md`.
+
+Data yang tidak ada di sumber tersebut — kode pos, nama dusun, batas wilayah,
+serta rincian pendidikan, kesehatan, pertanian, dan ekonomi — sengaja
+dibiarkan `null`. Jangan diisi dengan perkiraan.
 
 ## Lisensi
 

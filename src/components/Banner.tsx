@@ -11,8 +11,7 @@ export function Banner() {
     <div className="banner" role="status">
       <div className="wrap">
         <p>
-          <strong>Masih kerangka.</strong> Angka, foto, dan kegiatan di halaman
-          ini belum data resmi — jangan dipakai untuk keperluan administrasi.
+          <strong>Masih kerangka.</strong> {desa.meta.catatan}
         </p>
       </div>
     </div>

@@ -2,7 +2,7 @@
   "meta": {
     "tahap": "kerangka",
     "diperbarui": "2026-12-11",
-    "catatan": "Tahap kerangka: semua isi bertanda \"contoh\" belum data resmi desa."
+    "catatan": "Profil desa memakai data BPS 2026; potensi, kegiatan, dan galeri masih contoh."
   },
   "desa": {
     "nama": "Sudimampir",
@@ -12,64 +12,131 @@
   },
   "profil": [
     {
-      "label": "Desa",
-      "nilai": "Sudimampir",
-      "petunjuk": null
+      "kelompok": "Wilayah",
+      "label": "Luas wilayah",
+      "nilai": "4,52 km²",
+      "petunjuk": null,
+      "catatan": "Sekitar 13,4% dari luas Kecamatan Balongan (33,81 km²)."
     },
     {
-      "label": "Kecamatan",
-      "nilai": "Balongan",
-      "petunjuk": null
+      "kelompok": "Wilayah",
+      "label": "Jarak ke ibu kota kecamatan",
+      "nilai": "6 km",
+      "petunjuk": null,
+      "catatan": "Termasuk jarak terjauh ke pusat kecamatan."
     },
     {
-      "label": "Kabupaten",
-      "nilai": "Indramayu",
-      "petunjuk": null
+      "kelompok": "Wilayah",
+      "label": "Jarak ke ibu kota kabupaten",
+      "nilai": "13 km",
+      "petunjuk": null,
+      "catatan": "Termasuk jarak terjauh ke pusat kabupaten."
     },
     {
-      "label": "Provinsi",
-      "nilai": "Jawa Barat",
-      "petunjuk": null
+      "kelompok": "Wilayah",
+      "label": "Koordinat kantor desa",
+      "nilai": "-6,4148646; 108,3706057",
+      "petunjuk": null,
+      "catatan": "Lintang dan bujur posisi kantor desa.",
+      "tautan": "https://www.openstreetmap.org/?mlat=-6.4148646&mlon=108.3706057#map=16/-6.4148646/108.3706057"
     },
     {
+      "kelompok": "Wilayah",
       "label": "Kode pos",
       "nilai": null,
-      "petunjuk": "Cek di data wilayah atau kantor pos terdekat."
+      "petunjuk": "Belum ada di sumber BPS. Cek di data wilayah atau kantor pos terdekat.",
+      "catatan": null
     },
     {
-      "label": "Luas desa",
-      "nilai": null,
-      "petunjuk": "Ambil dari monografi desa atau data BPS kecamatan."
-    },
-    {
-      "label": "Jumlah dusun",
-      "nilai": null,
-      "petunjuk": "Sebutkan nama dusunnya juga, kalau ada."
-    },
-    {
-      "label": "Jumlah penduduk",
-      "nilai": null,
-      "petunjuk": "Tulis tahun datanya, misalnya: 5.400 jiwa (2025)."
-    },
-    {
+      "kelompok": "Wilayah",
       "label": "Batas utara",
       "nilai": null,
-      "petunjuk": null
+      "petunjuk": "Belum ada di sumber BPS. Lengkapi dari monografi desa.",
+      "catatan": null
     },
     {
+      "kelompok": "Wilayah",
       "label": "Batas selatan",
       "nilai": null,
-      "petunjuk": null
+      "petunjuk": "Belum ada di sumber BPS. Lengkapi dari monografi desa.",
+      "catatan": null
     },
     {
+      "kelompok": "Wilayah",
       "label": "Batas timur",
       "nilai": null,
-      "petunjuk": null
+      "petunjuk": "Belum ada di sumber BPS. Lengkapi dari monografi desa.",
+      "catatan": null
     },
     {
+      "kelompok": "Wilayah",
       "label": "Batas barat",
       "nilai": null,
-      "petunjuk": null
+      "petunjuk": "Belum ada di sumber BPS. Lengkapi dari monografi desa.",
+      "catatan": null
+    },
+    {
+      "kelompok": "Pemerintahan",
+      "label": "Rukun Warga (RW)",
+      "nilai": "6",
+      "petunjuk": null,
+      "catatan": "Terbanyak di Kecamatan Balongan bersama Desa Tegalurung."
+    },
+    {
+      "kelompok": "Pemerintahan",
+      "label": "Rukun Tetangga (RT)",
+      "nilai": "17",
+      "petunjuk": null,
+      "catatan": "Dari total 150 RT se-Kecamatan Balongan."
+    },
+    {
+      "kelompok": "Pemerintahan",
+      "label": "Jumlah dusun",
+      "nilai": null,
+      "petunjuk": "Belum ada di sumber BPS. Sebutkan nama dusunnya juga, kalau ada.",
+      "catatan": null
+    },
+    {
+      "kelompok": "Penduduk",
+      "label": "Jumlah penduduk",
+      "nilai": "6.900 jiwa",
+      "petunjuk": null,
+      "catatan": "Data 2025 · peringkat ke-2 di Kecamatan Balongan."
+    },
+    {
+      "kelompok": "Penduduk",
+      "label": "Laki-laki",
+      "nilai": "3.470 jiwa",
+      "petunjuk": null,
+      "catatan": null
+    },
+    {
+      "kelompok": "Penduduk",
+      "label": "Perempuan",
+      "nilai": "3.430 jiwa",
+      "petunjuk": null,
+      "catatan": null
+    },
+    {
+      "kelompok": "Penduduk",
+      "label": "Rasio jenis kelamin",
+      "nilai": "101,17",
+      "petunjuk": null,
+      "catatan": "Sedikit lebih banyak penduduk laki-laki."
+    },
+    {
+      "kelompok": "Penduduk",
+      "label": "Kepadatan penduduk",
+      "nilai": "1.525 jiwa/km²",
+      "petunjuk": null,
+      "catatan": "Di atas rata-rata kecamatan, 1.488 jiwa/km²."
+    },
+    {
+      "kelompok": "Penduduk",
+      "label": "Agama",
+      "nilai": "Islam — 6.898 jiwa",
+      "petunjuk": null,
+      "catatan": "Dari total 6.900 jiwa penduduk."
     }
   ],
   "potensi": [
@@ -135,16 +202,13 @@
   },
   "sumber": [
     {
-      "nama": "BPS Kabupaten Indramayu",
+      "nama": "Kecamatan Balongan Dalam Angka 2026 (BPS)",
       "tautan": "https://indramayukab.bps.go.id/"
-    },
-    {
-      "nama": "Kementerian Desa (data desa)",
-      "tautan": "https://kemendesa.go.id/"
     },
     {
       "nama": "Monografi Desa Sudimampir",
       "tautan": null
     }
-  ]
+  ],
+  "sumberCatatan": "Angka profil menggambarkan kondisi umum tahun 2025. Rincian per desa untuk pendidikan, kesehatan, pertanian, serta ekonomi belum tersedia di sumber ini."
 }

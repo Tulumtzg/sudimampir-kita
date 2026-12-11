@@ -1,9 +1,12 @@
 import mentah from './desa.json'
 
 export interface ProfilItem {
+  kelompok: string
   label: string
   nilai: string | null
   petunjuk: string | null
+  catatan: string | null
+  tautan?: string | null
 }
 
 export interface Potensi {
@@ -56,6 +59,7 @@ export interface DataDesa {
   galeri: Foto[]
   kontak: Kontak
   sumber: Sumber[]
+  sumberCatatan: string
 }
 
 /**
