@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "tahap": "kerangka",
+    "diperbarui": "2026-12-11",
+    "catatan": "Tahap kerangka: semua isi bertanda \"contoh\" belum data resmi desa."
+  },
+  "desa": {
+    "nama": "Sudimampir",
+    "kecamatan": "Balongan",
+    "kabupaten": "Indramayu",
+    "provinsi": "Jawa Barat"
+  },
+  "profil": [
+    {
+      "label": "Desa",
+      "nilai": "Sudimampir",
+      "petunjuk": null
+    },
+    {
+      "label": "Kecamatan",
+      "nilai": "Balongan",
+      "petunjuk": null
+    },
+    {
+      "label": "Kabupaten",
+      "nilai": "Indramayu",
+      "petunjuk": null
+    },
+    {
+      "label": "Provinsi",
+      "nilai": "Jawa Barat",
+      "petunjuk": null
+    },
+    {
+      "label": "Kode pos",
+      "nilai": null,
+      "petunjuk": "Cek di data wilayah atau kantor pos terdekat."
+    },
+    {
+      "label": "Luas desa",
+      "nilai": null,
+      "petunjuk": "Ambil dari monografi desa atau data BPS kecamatan."
+    },
+    {
+      "label": "Jumlah dusun",
+      "nilai": null,
+      "petunjuk": "Sebutkan nama dusunnya juga, kalau ada."
+    },
+    {
+      "label": "Jumlah penduduk",
+      "nilai": null,
+      "petunjuk": "Tulis tahun datanya, misalnya: 5.400 jiwa (2025)."
+    },
+    {
+      "label": "Batas utara",
+      "nilai": null,
+      "petunjuk": null
+    },
+    {
+      "label": "Batas selatan",
+      "nilai": null,
+      "petunjuk": null
+    },
+    {
+      "label": "Batas timur",
+      "nilai": null,
+      "petunjuk": null
+    },
+    {
+      "label": "Batas barat",
+      "nilai": null,
+      "petunjuk": null
+    }
+  ],
+  "potensi": [
+    {
+      "judul": "Pertanian",
+      "ringkas": "Padi dan palawija. Tulis komoditas utama, musim tanam, dan kelompok tani yang aktif.",
+      "contoh": true
+    },
+    {
+      "judul": "Tambak dan perikanan",
+      "ringkas": "Bandeng, udang, atau ikan lain. Sebutkan luas tambak dan hasil panen bila ada datanya.",
+      "contoh": true
+    },
+    {
+      "judul": "UMKM dan warung",
+      "ringkas": "Makanan olahan, jasa, atau kerajinan. Satu kartu bisa berisi beberapa nama usaha.",
+      "contoh": true
+    }
+  ],
+  "kegiatan": [
+    {
+      "tanggal": null,
+      "judul": "Contoh: Kerja bakti saluran irigasi",
+      "ringkas": "Ganti dengan kegiatan yang benar-benar terjadi atau akan berlangsung. Tulis tempat dan jamnya.",
+      "contoh": true
+    },
+    {
+      "tanggal": null,
+      "judul": "Contoh: Posyandu balita dan ibu hamil",
+      "ringkas": "Jadwal rutin sebaiknya ditulis sekali, lalu diperbarui tanggalnya setiap bulan.",
+      "contoh": true
+    },
+    {
+      "tanggal": null,
+      "judul": "Contoh: Musyawarah desa",
+      "ringkas": "Agenda yang perlu diketahui warga. Ringkas saja, satu atau dua kalimat.",
+      "contoh": true
+    }
+  ],
+  "galeri": [
+    {
+      "judul": "Contoh: suasana sawah pagi hari",
+      "foto": null,
+      "contoh": true
+    },
+    {
+      "judul": "Contoh: kegiatan warga",
+      "foto": null,
+      "contoh": true
+    },
+    {
+      "judul": "Contoh: produk UMKM desa",
+      "foto": null,
+      "contoh": true
+    }
+  ],
+  "kontak": {
+    "alamat": null,
+    "telepon": null,
+    "surel": null,
+    "jamLayanan": null,
+    "catatan": "Isi hanya kanal yang memang boleh dipublikasikan. Kalau belum ada, biarkan kosong dan tulis nama perangkat desa yang bisa dihubungi lewat balai desa."
+  },
+  "sumber": [
+    {
+      "nama": "BPS Kabupaten Indramayu",
+      "tautan": "https://indramayukab.bps.go.id/"
+    },
+    {
+      "nama": "Kementerian Desa (data desa)",
+      "tautan": "https://kemendesa.go.id/"
+    },
+    {
+      "nama": "Monografi Desa Sudimampir",
+      "tautan": null
+    }
+  ]
+}
