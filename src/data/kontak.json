@@ -1,0 +1,22 @@
+{
+  "kanal": {
+    "whatsapp": null,
+    "surel": null,
+    "alamat": null,
+    "jamLayanan": null,
+    "catatan": "Nomor WhatsApp dan surel resmi Kanal Tajug belum diumumkan. Setelah tersedia, formulir pengajuan akan otomatis mengarah ke kanal tersebut."
+  },
+  "desa": {
+    "alamat": null,
+    "telepon": null,
+    "surel": null,
+    "jamLayanan": null,
+    "catatan": "Isi hanya kanal yang memang boleh dipublikasikan. Kalau belum ada, biarkan kosong dan tulis nama perangkat desa yang bisa dihubungi lewat balai desa."
+  },
+  "sosial": {
+    "instagram": null,
+    "facebook": null,
+    "youtube": null,
+    "tiktok": null
+  }
+}

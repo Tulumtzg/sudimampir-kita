@@ -1,0 +1,15 @@
+{
+  "nama": "Kanal Tajug",
+  "tagline": "Suara kampung. Cerita yang tumbuh.",
+  "deskripsi": "Media digital masyarakat Sudimampir, Kecamatan Balongan, Kabupaten Indramayu. Ruang untuk informasi warga, promosi UMKM lokal, publikasi kegiatan, dan dokumentasi budaya.",
+  "wilayah": {
+    "desa": "Sudimampir",
+    "kecamatan": "Balongan",
+    "kabupaten": "Indramayu",
+    "provinsi": "Jawa Barat"
+  },
+  "inisiator": "Tajug Digital Lab",
+  "domain": "https://sudimampir.tulumtzg.my.id",
+  "pernyataanIdentitas": "KANAL TAJUG — Media digital masyarakat Sudimampir. Diinisiasi oleh Tajug Digital Lab.",
+  "catatanIndependensi": "Kanal Tajug adalah media digital independen yang diinisiasi Tajug Digital Lab. Kanal ini bukan situs resmi Pemerintah Desa Sudimampir dan tidak mewakili pemerintah desa."
+}

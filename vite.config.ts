@@ -4,7 +4,7 @@ import { defineConfig } from 'vite'
 // https://vite.dev/config/
 export default defineConfig({
   // Alamat aset dibuat relatif supaya situs tetap jalan di domain sendiri
-  // maupun di subfolder, misalnya https://nama.github.io/sudimampir-kita/.
+  // maupun di subfolder, misalnya https://nama.github.io/nama-repo/.
   base: './',
   devtools: {
     // Remove this `apply` property to enable devtools for build as well

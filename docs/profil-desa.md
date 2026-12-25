@@ -1,6 +1,7 @@
 # Profil Desa Sudimampir — ringkasan data
 
-Catatan ini merangkum data desa yang dipakai di situs. Sumber utamanya
+Catatan ini merangkum data desa yang dipakai di **Kanal Tajug** — media digital
+masyarakat Sudimampir yang diinisiasi Tajug Digital Lab. Sumber utamanya
 **Kecamatan Balongan Dalam Angka 2026** (BPS Kabupaten Indramayu), dengan
 kondisi umum tahun 2025.
 
@@ -45,3 +46,7 @@ Rincian per desa untuk sektor berikut belum ada di publikasi tersebut:
 Begitu juga kode pos, nama dusun, dan batas wilayah desa. Semuanya masih
 ditandai "Belum diisi" di situs, dan sebaiknya dilengkapi dari monografi desa
 atau keterangan kantor desa — bukan diperkirakan.
+
+Data ini disimpan di `src/data/profil-desa.json` dan ditampilkan di halaman
+`#/profil-desa`. Kanal Tajug adalah media digital independen, bukan situs resmi
+Pemerintah Desa Sudimampir.

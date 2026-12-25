@@ -2,7 +2,7 @@
   "meta": {
     "tahap": "kerangka",
     "diperbarui": "2026-12-11",
-    "catatan": "Profil desa memakai data BPS 2026; potensi, kegiatan, dan galeri masih contoh."
+    "catatan": "Profil desa memakai data BPS 2026. Data yang belum tersedia dibiarkan kosong dan ditandai, bukan diperkirakan."
   },
   "desa": {
     "nama": "Sudimampir",
@@ -139,67 +139,6 @@
       "catatan": "Dari total 6.900 jiwa penduduk."
     }
   ],
-  "potensi": [
-    {
-      "judul": "Pertanian",
-      "ringkas": "Padi dan palawija. Tulis komoditas utama, musim tanam, dan kelompok tani yang aktif.",
-      "contoh": true
-    },
-    {
-      "judul": "Tambak dan perikanan",
-      "ringkas": "Bandeng, udang, atau ikan lain. Sebutkan luas tambak dan hasil panen bila ada datanya.",
-      "contoh": true
-    },
-    {
-      "judul": "UMKM dan warung",
-      "ringkas": "Makanan olahan, jasa, atau kerajinan. Satu kartu bisa berisi beberapa nama usaha.",
-      "contoh": true
-    }
-  ],
-  "kegiatan": [
-    {
-      "tanggal": null,
-      "judul": "Contoh: Kerja bakti saluran irigasi",
-      "ringkas": "Ganti dengan kegiatan yang benar-benar terjadi atau akan berlangsung. Tulis tempat dan jamnya.",
-      "contoh": true
-    },
-    {
-      "tanggal": null,
-      "judul": "Contoh: Posyandu balita dan ibu hamil",
-      "ringkas": "Jadwal rutin sebaiknya ditulis sekali, lalu diperbarui tanggalnya setiap bulan.",
-      "contoh": true
-    },
-    {
-      "tanggal": null,
-      "judul": "Contoh: Musyawarah desa",
-      "ringkas": "Agenda yang perlu diketahui warga. Ringkas saja, satu atau dua kalimat.",
-      "contoh": true
-    }
-  ],
-  "galeri": [
-    {
-      "judul": "Contoh: suasana sawah pagi hari",
-      "foto": null,
-      "contoh": true
-    },
-    {
-      "judul": "Contoh: kegiatan warga",
-      "foto": null,
-      "contoh": true
-    },
-    {
-      "judul": "Contoh: produk UMKM desa",
-      "foto": null,
-      "contoh": true
-    }
-  ],
-  "kontak": {
-    "alamat": null,
-    "telepon": null,
-    "surel": null,
-    "jamLayanan": null,
-    "catatan": "Isi hanya kanal yang memang boleh dipublikasikan. Kalau belum ada, biarkan kosong dan tulis nama perangkat desa yang bisa dihubungi lewat balai desa."
-  },
   "sumber": [
     {
       "nama": "Kecamatan Balongan Dalam Angka 2026 (BPS)",

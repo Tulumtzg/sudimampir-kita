@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sudimampir Kita">
-  <rect width="64" height="64" rx="14" fill="#1d6b46" />
-  <g fill="#faf7f1">
-    <rect x="14" y="22" width="16" height="4" rx="2" />
-    <rect x="14" y="31" width="36" height="4" rx="2" />
-    <rect x="14" y="40" width="26" height="4" rx="2" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Kanal Tajug</title>
+  <rect width="64" height="64" rx="8" fill="#183B32" />
+  <g fill="#F4F0E7">
+    <path d="M32 11 42 22H22L32 11Z" />
+    <path d="M32 25 47 37H17L32 25Z" />
+    <path d="M32 40 54 53H10L32 40Z" />
   </g>
+  <circle cx="51" cy="13" r="4" fill="#C76B48" />
 </svg>

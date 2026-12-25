@@ -1,0 +1,66 @@
+{
+  "umkm": [
+    {
+      "id": "kuliner",
+      "nama": "Kuliner",
+      "deskripsi": "Olahan siap saji, jajanan, dan hidangan khas warga."
+    },
+    {
+      "id": "makanan-minuman",
+      "nama": "Makanan dan minuman",
+      "deskripsi": "Produk makanan kemasan, minuman, dan oleh-oleh."
+    },
+    {
+      "id": "pertanian-hasil-bumi",
+      "nama": "Pertanian dan hasil bumi",
+      "deskripsi": "Hasil panen, bibit, dan olahan pertanian warga."
+    },
+    {
+      "id": "kerajinan",
+      "nama": "Kerajinan",
+      "deskripsi": "Kerajinan tangan dan barang buatan warga."
+    },
+    {
+      "id": "fashion",
+      "nama": "Fashion",
+      "deskripsi": "Pakaian, kain, aksesori, dan produk fesyen lokal."
+    },
+    {
+      "id": "jasa",
+      "nama": "Jasa",
+      "deskripsi": "Layanan jasa yang dijalankan warga Sudimampir."
+    },
+    {
+      "id": "lainnya",
+      "nama": "Lainnya",
+      "deskripsi": "Usaha lain yang belum termasuk kategori di atas."
+    }
+  ],
+  "artikel": [
+    {
+      "id": "berita",
+      "nama": "Berita",
+      "deskripsi": "Kabar, informasi, dan peristiwa terbaru di Sudimampir."
+    },
+    {
+      "id": "cerita",
+      "nama": "Cerita warga",
+      "deskripsi": "Profil warga dan kisah keseharian masyarakat."
+    },
+    {
+      "id": "pelaku-usaha",
+      "nama": "Cerita pelaku usaha",
+      "deskripsi": "Perjalanan dan pengalaman warga yang berusaha."
+    },
+    {
+      "id": "budaya",
+      "nama": "Budaya & aktivitas",
+      "deskripsi": "Tradisi, seni, dan kegiatan bersama masyarakat."
+    },
+    {
+      "id": "kegiatan",
+      "nama": "Kegiatan",
+      "deskripsi": "Liputan dan catatan kegiatan masyarakat."
+    }
+  ]
+}

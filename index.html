@@ -3,21 +3,84 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sudimampir Kita — Desa Sudimampir, Balongan, Indramayu</title>
+    <title>Kanal Tajug — Media Digital Masyarakat Sudimampir</title>
     <meta
       name="description"
-      content="Kabar, kegiatan, dan potensi Desa Sudimampir, Kecamatan Balongan, Indramayu. Dikelola warga secara sukarela."
+      content="Kanal Tajug adalah media digital masyarakat Sudimampir, Kecamatan Balongan, Kabupaten Indramayu. Ruang untuk informasi warga, promosi UMKM lokal, publikasi kegiatan, dan dokumentasi budaya. Diinisiasi oleh Tajug Digital Lab."
     />
-    <meta name="theme-color" content="#faf7f1" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#15130f" media="(prefers-color-scheme: dark)" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="author" content="Tajug Digital Lab" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#183B32" />
+    <link rel="canonical" href="https://sudimampir.tulumtzg.my.id/" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%og-kanal-tajug.png" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:site_name" content="Kanal Tajug" />
+    <meta property="og:title" content="Kanal Tajug — Media Digital Masyarakat Sudimampir" />
+    <meta
+      property="og:description"
+      content="Suara kampung. Cerita yang tumbuh. Media digital masyarakat Sudimampir, Balongan, Indramayu — diinisiasi oleh Tajug Digital Lab."
+    />
+    <meta property="og:url" content="https://sudimampir.tulumtzg.my.id/" />
+    <meta property="og:image" content="https://sudimampir.tulumtzg.my.id/og-kanal-tajug.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Kanal Tajug — Suara kampung. Cerita yang tumbuh. Media digital masyarakat Sudimampir."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kanal Tajug — Media Digital Masyarakat Sudimampir" />
+    <meta
+      name="twitter:description"
+      content="Suara kampung. Cerita yang tumbuh. Media digital masyarakat Sudimampir, Balongan, Indramayu — diinisiasi oleh Tajug Digital Lab."
+    />
+    <meta name="twitter:image" content="https://sudimampir.tulumtzg.my.id/og-kanal-tajug.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Kanal Tajug",
+        "alternateName": "Kanal Tajug Sudimampir",
+        "url": "https://sudimampir.tulumtzg.my.id/",
+        "description": "Media digital masyarakat Sudimampir, Kecamatan Balongan, Kabupaten Indramayu. Diinisiasi oleh Tajug Digital Lab.",
+        "inLanguage": "id-ID",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Tajug Digital Lab"
+        }
+      }
+    </script>
   </head>
   <body>
     <noscript>
-      <p style="font-family: system-ui, sans-serif; padding: 2rem; text-align: center">
-        Halaman ini memerlukan JavaScript untuk tampil. Isinya tetap bisa dibaca
-        lewat sumber data di repositori.
-      </p>
+      <div
+        style="
+          max-width: 44rem;
+          margin: 0 auto;
+          padding: 3rem 1.5rem;
+          font-family: Georgia, 'Times New Roman', serif;
+          color: #183b32;
+          background: #f4f0e7;
+          line-height: 1.6;
+        "
+      >
+        <p style="font-family: system-ui, sans-serif; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: #934527">
+          Kanal Tajug
+        </p>
+        <h1 style="font-size: 2.2rem; line-height: 1.1; margin: 0.6rem 0 1rem">Suara kampung. Cerita yang tumbuh.</h1>
+        <p>
+          Kanal Tajug adalah media digital masyarakat Sudimampir, Kecamatan Balongan, Kabupaten Indramayu,
+          yang diinisiasi oleh Tajug Digital Lab. Halaman ini memerlukan JavaScript untuk tampil. Data
+          kanal tetap dapat dibaca langsung di folder <code>src/data</code> pada repositori.
+        </p>
+      </div>
     </noscript>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
