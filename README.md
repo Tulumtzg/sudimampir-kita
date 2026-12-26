@@ -15,17 +15,22 @@ basis data, tanpa login, tanpa pelacak.
 
 ## Status isi
 
-Kerangka situs dan seluruh halaman sudah jadi, tetapi **isi editorial sengaja
-dibiarkan kosong** sampai data yang benar-benar terverifikasi tersedia:
+Kerangka situs dan seluruh halaman sudah jadi. Isi editorial hanya diterbitkan
+bila faktanya tersedia; data yang belum ada tetap dibiarkan kosong.
 
-- `src/data/artikel.json` — `[]`
-- `src/data/umkm.json` — `[]`
-- `src/data/agenda.json` — `[]`
-- `src/data/galeri.json` — `[]`
+Per 26 Desember 2026 isi yang sudah terbit:
 
-Semua bagian yang kosong menampilkan keadaan kosong yang jujur dan ajakan untuk
-mengirim kabar lewat halaman Kirim. Jangan mengisi dengan berita, usaha, harga,
-jadwal, foto stok, atau angka karangan. Profil desa sudah berisi data BPS yang
+- `src/data/umkm.json` — 1 usaha, **Yusril Bike Store** (kategori "Lainnya",
+  tanpa rincian produk, harga, jam buka, atau kontak).
+- `src/data/artikel.json` — 1 artikel rubrik "Cerita pelaku usaha" tentang
+  Yusril Bike Store, disusun dari foto dokumentasi yang tersedia.
+- `src/data/galeri.json` — 1 foto potret Yusril Bike Store.
+- `src/data/agenda.json` — masih `[]`.
+
+Fakta yang belum diberikan pemilik atau warga tidak dicantumkan. Bagian lain
+yang kosong menampilkan keadaan kosong yang jujur dan ajakan untuk mengirim
+kabar lewat halaman Kirim. Jangan mengisi dengan berita, usaha, harga, jadwal,
+foto stok, atau angka karangan. Profil desa sudah berisi data BPS yang
 dipertahankan dari versi sebelumnya (lihat `docs/profil-desa.md`).
 
 ## Menjalankan di komputer

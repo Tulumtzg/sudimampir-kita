@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "id": "yusril-bike-store",
+    "slug": "yusril-bike-store",
+    "namaUsaha": "Yusril Bike Store",
+    "pemilik": null,
+    "kategori": "lainnya",
+    "deskripsi": "Usaha sepeda di Sudimampir.",
+    "foto": "foto/yusril-bike-store-1.jpg",
+    "fotoAlt": "Deretan sepeda dan komponen di area Yusril Bike Store.",
+    "produk": [],
+    "lokasi": {
+      "alamat": null,
+      "dusun": null,
+      "patokan": null,
+      "peta": null
+    },
+    "whatsapp": null,
+    "izinKontak": false,
+    "jamBuka": null,
+    "status": "aktif",
+    "tanggalDiperbarui": "2026-12-26",
+    "catatan": null
+  }
+]

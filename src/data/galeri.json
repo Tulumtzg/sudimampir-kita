@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "yusril-bike-store-1",
+    "judul": "Yusril Bike Store",
+    "keterangan": "Deretan sepeda dan komponen di area usaha.",
+    "foto": "foto/yusril-bike-store-1.jpg",
+    "fotoAlt": "Deretan sepeda dan komponen di area Yusril Bike Store.",
+    "tanggal": null,
+    "lokasi": "Sudimampir",
+    "orientasi": "potret"
+  }
+]

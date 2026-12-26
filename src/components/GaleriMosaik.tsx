@@ -10,8 +10,9 @@ function rasioFoto(orientasi: FotoGaleriTampil['orientasi']): string {
 
 /** Grid dokumentasi editorial dengan ukuran bingkai yang bervariasi. */
 export function GaleriMosaik({ daftar }: { daftar: FotoGaleriTampil[] }) {
+  const tunggal = daftar.length === 1
   return (
-    <div className="galeri-mosaik">
+    <div className={`galeri-mosaik${tunggal ? ' galeri-mosaik--tunggal' : ''}`}>
       {daftar.map((foto) => {
         const meta = [foto.lokasi, foto.tanggal ? formatTanggal(foto.tanggal) : null]
           .filter(Boolean)

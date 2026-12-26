@@ -2281,6 +2281,19 @@ html.menu-terbuka .topbar {
   }
 }
 
+/* Satu foto: tampil lebih besar di tengah, tanpa menyisakan kolom kosong. */
+.galeri-mosaik.galeri-mosaik--tunggal {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  columns: auto;
+  max-width: 28rem;
+  margin-inline: auto;
+}
+
+.galeri-mosaik--tunggal .galeri-item {
+  margin-bottom: 0;
+}
+
 /* ---------- Indeks artikel + penyaring ---------- */
 
 .penyaring {

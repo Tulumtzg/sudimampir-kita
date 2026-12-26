@@ -128,12 +128,16 @@ export function katalogUmkm(pilihan?: { q?: string; kategoriId?: string }): Item
   return hasil
 }
 
-/** Produk untuk Ruang UMKM di beranda: utamakan yang ditandai unggulan. */
+/**
+ * Isi Ruang UMKM di beranda: produk unggulan lebih dulu, lalu produk lain,
+ * lalu usaha yang belum merinci produknya (tetap tampil sebagai kartu usaha).
+ */
 export function produkPilihan(batas = 6): ItemKatalog[] {
-  const semua = katalogUmkm().filter((item) => item.produk !== null)
+  const semua = katalogUmkm()
   const unggulan = semua.filter((item) => item.produk?.unggulan)
-  const lainnya = semua.filter((item) => !item.produk?.unggulan)
-  return [...unggulan, ...lainnya].slice(0, batas)
+  const produkLain = semua.filter((item) => item.produk !== null && !item.produk.unggulan)
+  const tanpaProduk = semua.filter((item) => item.produk === null)
+  return [...unggulan, ...produkLain, ...tanpaProduk].slice(0, batas)
 }
 
 export function cariUmkm(slug: string): Umkm | null {
